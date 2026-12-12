@@ -21,3 +21,5 @@ HTML, CSS, JavaScript, iTunes Search API, and YouTube API.
 ## Disclaimer
 
 Nova does not host music directly. All music and artwork belong to their respective rights holders. Public deployment must comply with applicable API terms.
+
+*Made with [ChatGPT](https://chatgpt.com/)*
