@@ -873,6 +873,41 @@ input[type="range"]::-moz-range-thumb {
     color: var(--background);
 }
 
+.sidebar {
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #245365 transparent;
+    overscroll-behavior-y: contain;
+}
+
+.sidebar > * {
+    flex-shrink: 0;
+}
+
+.sidebar .playlist-list {
+    flex: 1 0 auto;
+    overflow: visible;
+    max-height: none;
+}
+
+.sidebar .youtube-container {
+    margin-top: auto;
+}
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #245365;
+    border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
 @media (max-width: 1100px) {
     :root {
         --sidebar-width: 250px;
